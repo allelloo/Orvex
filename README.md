@@ -1,5 +1,8 @@
 # 🚀 Orvex
 
+<img width="60" height="47" alt="logoGray" src="https://github.com/user-attachments/assets/09d1e3f0-1e19-4269-99d4-4cf8ccb3a1d1" />
+
+
 > A brief, high-level description of what this project does and the problem it solves.
 
 [![Status](https://img.shields.io/badge/Status-Active-success?style=flat-square)]()
