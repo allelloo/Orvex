@@ -1,6 +1,6 @@
 # 🚀 Orvex
 
-<img width="60" height="47" alt="logoGray" src="https://github.com/user-attachments/assets/09d1e3f0-1e19-4269-99d4-4cf8ccb3a1d1" />
+<img width="616" height="164" alt="giphy" src="https://github.com/user-attachments/assets/efec57ae-3f20-4b92-801e-42120cb5c337" />
 
 
 > A brief, high-level description of what this project does and the problem it solves.
